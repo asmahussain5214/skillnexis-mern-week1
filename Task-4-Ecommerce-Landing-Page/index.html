@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LOOM & LEAF — thoughtfully curated home décor, textiles, lighting and lifestyle essentials.">
+    <title>LOOM & LEAF | Thoughtful Living</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="announcement">
+        Thoughtful things for a slower, more beautiful life.
+        <span>Complimentary shipping on orders over ₹2,499</span>
+    </div>
+
+    <header class="header" id="top">
+        <button class="icon-button menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+            <span></span><span></span>
+        </button>
+
+        <a class="logo" href="#top">LOOM <span>&</span> LEAF</a>
+
+        <nav class="desktop-nav" aria-label="Main navigation">
+            <a href="#shop">Shop</a>
+            <a href="#collections">Collections</a>
+            <a href="#story">Our Story</a>
+            <a href="#journal">Journal</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="icon-button" id="searchToggle" aria-label="Search products">⌕</button>
+            <button class="icon-button wishlist-header" id="wishlistToggle" aria-label="View wishlist">
+                ♡ <span id="wishlistCount">0</span>
+            </button>
+            <button class="cart-button" id="cartToggle" aria-label="Open shopping bag">
+                Bag <span id="cartCount">0</span>
+            </button>
+        </div>
+    </header>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" hidden>
+        <a href="#shop">Shop all</a>
+        <a href="#collections">Collections</a>
+        <a href="#story">Our story</a>
+        <a href="#journal">Journal</a>
+    </nav>
+
+    <section class="search-panel" id="searchPanel" hidden>
+        <div class="search-inner">
+            <input type="search" id="searchInput" placeholder="Search ceramics, textiles, lighting..." aria-label="Search products">
+            <button id="closeSearch" class="text-button">Close ×</button>
+        </div>
+    </section>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">THE ART OF SLOW LIVING</p>
+                <h1>Make room for<br><em>the meaningful.</em></h1>
+                <p>Everyday objects, thoughtfully chosen. Discover pieces that bring warmth, character and quiet beauty into your home.</p>
+                <a href="#shop" class="button button-dark">Explore the collection <span>↗</span></a>
+                <div class="hero-note">
+                    <span class="note-line"></span>
+                    <span>CONSIDERED DESIGN · NATURAL MATERIALS</span>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1400&q=85" alt="Warm, naturally styled living room with neutral home décor">
+                <div class="image-caption">
+                    <span>01 / THE LIVING EDIT</span>
+                    <span>Spaces that feel like home.</span>
+                </div>
+            </div>
+            <div class="hero-side-label">LIVE SIMPLY · LIVE BEAUTIFULLY</div>
+        </section>
+
+        <section class="intro-strip">
+            <p>Less, but better.</p>
+            <span>We believe the things we live with should mean something. Our collection celebrates thoughtful design, honest materials and the beauty of everyday rituals.</span>
+        </section>
+
+        <section class="section collections-section" id="collections">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">FIND YOUR FEEL</p>
+                    <h2>Explore <em>by collection.</em></h2>
+                </div>
+                <a href="#shop" class="underlined-link">View everything ↗</a>
+            </div>
+
+            <div class="category-grid">
+                <button class="category-card" data-category="Decor">
+                    <img src="https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=700&q=80" alt="Decorative ceramic home objects">
+                    <span class="category-number">01</span>
+                    <span class="category-name">Objects & Décor ↗</span>
+                </button>
+                <button class="category-card" data-category="Lighting">
+                    <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=700&q=80" alt="Warm ambient interior lighting">
+                    <span class="category-number">02</span>
+                    <span class="category-name">Lighting ↗</span>
+                </button>
+                <button class="category-card" data-category="Textiles">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=700&q=80" alt="Soft natural home textiles">
+                    <span class="category-number">03</span>
+                    <span class="category-name">Textiles ↗</span>
+                </button>
+                <button class="category-card" data-category="Accessories">
+                    <img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=700&q=80" alt="Minimal lifestyle accessories">
+                    <span class="category-number">04</span>
+                    <span class="category-name">Everyday Objects ↗</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="section shop-section" id="shop">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">THE CURRENT EDIT</p>
+                    <h2>Pieces to <em>live with.</em></h2>
+                    <p class="section-description">A little beauty for the everyday.</p>
+                </div>
+                <span class="product-total" id="productTotal">06 PIECES</span>
+            </div>
+
+            <div class="shop-toolbar">
+                <div class="filter-list" id="filterList" aria-label="Filter products">
+                    <button class="filter-button active" data-filter="All">All pieces</button>
+                    <button class="filter-button" data-filter="Decor">Décor</button>
+                    <button class="filter-button" data-filter="Lighting">Lighting</button>
+                    <button class="filter-button" data-filter="Textiles">Textiles</button>
+                    <button class="filter-button" data-filter="Accessories">Accessories</button>
+                </div>
+                <label class="sort-control">
+                    Sort:
+                    <select id="sortSelect" aria-label="Sort products">
+                        <option value="featured">Featured</option>
+                        <option value="low">Price: low to high</option>
+                        <option value="high">Price: high to low</option>
+                        <option value="name">Name: A to Z</option>
+                    </select>
+                </label>
+            </div>
+
+            <p class="results-message" id="resultsMessage" aria-live="polite"></p>
+            <div class="product-grid" id="productGrid"></div>
+        </section>
+
+        <section class="story-section" id="story">
+            <div class="story-image">
+                <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1100&q=85" alt="Calm, thoughtfully styled home interior">
+            </div>
+            <div class="story-content">
+                <p class="eyebrow">A NOTE FROM OUR STUDIO</p>
+                <h2>Good things<br>take <em>thought.</em></h2>
+                <p>LOOM & LEAF began with a simple idea: a home should tell your story. We bring together considered objects, natural textures and timeless forms to make everyday living feel a little more special.</p>
+                <a href="#journal" class="underlined-link">Discover our philosophy ↗</a>
+                <span class="story-signature">Live with intention.</span>
+            </div>
+        </section>
+
+        <section class="journal-section section" id="journal">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">NOTES ON LIVING</p>
+                    <h2>The <em>little journal.</em></h2>
+                </div>
+                <span class="product-total">IDEAS · INSPIRATION · RITUALS</span>
+            </div>
+            <div class="journal-grid">
+                <article class="journal-card">
+                    <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80" alt="Natural materials and neutral interior">
+                    <p class="eyebrow">01 / INTERIORS</p>
+                    <h3>The beauty of a slower space.</h3>
+                    <p>Simple ways to create a home that feels calm and personal.</p>
+                </article>
+                <article class="journal-card">
+                    <img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=800&q=80" alt="Thoughtfully arranged home objects">
+                    <p class="eyebrow">02 / OBJECTS</p>
+                    <h3>Choose pieces with purpose.</h3>
+                    <p>Why thoughtful choices can make everyday spaces more meaningful.</p>
+                </article>
+                <article class="journal-card">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80" alt="Warm and welcoming home">
+                    <p class="eyebrow">03 / RITUALS</p>
+                    <h3>Make the everyday a ritual.</h3>
+                    <p>Find beauty in the small moments that make a house a home.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <p class="eyebrow">A LETTER FROM US</p>
+            <h2>A little note of <em>inspiration.</em></h2>
+            <p>New collections, thoughtful ideas and occasional good things. No noise.</p>
+            <form id="newsletterForm" class="newsletter-form" novalidate>
+                <input type="email" id="newsletterEmail" placeholder="Your email address" aria-label="Email address" required>
+                <button type="submit">Join the list ↗</button>
+            </form>
+            <p id="newsletterMessage" class="newsletter-message" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-main">
+            <div>
+                <a class="logo footer-logo" href="#top">LOOM <span>&</span> LEAF</a>
+                <p>Thoughtful things for<br>a more meaningful everyday.</p>
+            </div>
+            <div class="footer-links">
+                <div><h4>EXPLORE</h4><a href="#shop">Shop all</a><a href="#collections">Collections</a><a href="#story">Our story</a></div>
+                <div><h4>CONNECT</h4><a href="#journal">Journal</a><a href="#newsletterForm">Newsletter</a><a href="mailto:hello@loomandleaf.example">Contact us</a></div>
+                <div><h4>THE DETAILS</h4><span>Thoughtful design</span><span>Natural materials</span><span>Made for everyday</span></div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2026 LOOM & LEAF · DEMO STOREFRONT</span>
+            <a href="#top">BACK TO TOP ↑</a>
+        </div>
+    </footer>
+
+    <div class="overlay" id="overlay" hidden></div>
+
+    <aside class="side-drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
+        <div class="drawer-header">
+            <div><p class="eyebrow">YOUR SELECTION</p><h2>Your bag <span id="drawerCount">(0)</span></h2></div>
+            <button class="icon-button close-drawer" data-close="cart" aria-label="Close bag">×</button>
+        </div>
+        <div class="drawer-content" id="cartItems"></div>
+        <div class="drawer-footer">
+            <div class="subtotal-row"><span>Subtotal</span><strong id="cartSubtotal">₹0</strong></div>
+            <p>Shipping and taxes calculated at checkout.</p>
+            <button class="button button-dark checkout-button" id="checkoutButton">Continue to checkout ↗</button>
+            <small class="demo-disclaimer">Demo only — checkout is not connected to a payment service.</small>
+        </div>
+    </aside>
+
+    <aside class="side-drawer" id="wishlistDrawer" aria-label="Wishlist" aria-hidden="true">
+        <div class="drawer-header">
+            <div><p class="eyebrow">SAVED FOR LATER</p><h2>Your wishlist</h2></div>
+            <button class="icon-button close-drawer" data-close="wishlist" aria-label="Close wishlist">×</button>
+        </div>
+        <div class="drawer-content" id="wishlistItems"></div>
+    </aside>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>

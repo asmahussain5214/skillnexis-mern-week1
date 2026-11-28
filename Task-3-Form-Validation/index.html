@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LaunchPad internship application portal.">
+    <title>LaunchPad | Internship Application</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="navbar">
+    <a href="#" class="brand">LAUNCH<span>PAD.</span></a>
+    <span class="nav-label">CAREER OPPORTUNITIES</span>
+</header>
+
+<main class="page-container">
+
+    <section class="intro">
+        <p class="eyebrow">YOUR FUTURE STARTS HERE</p>
+        <h1>Make your next move <span>count.</span></h1>
+        <p>Tell us about yourself and take the first step towards your next opportunity.</p>
+    </section>
+
+    <section class="application-card">
+
+        <div class="card-heading">
+            <div>
+                <p class="eyebrow">INTERNSHIP PROGRAM</p>
+                <h2>Application Form</h2>
+            </div>
+            <span class="required-note">* Required fields</span>
+        </div>
+
+        <!-- Progress indicator -->
+        <div class="progress-area">
+            <div class="progress-track">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+
+            <div class="steps">
+                <span class="step-label active">01 Personal</span>
+                <span class="step-label">02 Education</span>
+                <span class="step-label">03 Skills</span>
+                <span class="step-label">04 Review</span>
+            </div>
+        </div>
+
+        <form id="applicationForm" novalidate>
+
+            <!-- STEP 1 -->
+            <section class="form-step active" data-step="0">
+
+                <div class="step-heading">
+                    <p class="eyebrow">STEP 01 / 04</p>
+                    <h3>Let's get to know you.</h3>
+                    <p>Start with your basic contact information.</p>
+                </div>
+
+                <div class="form-grid">
+
+                    <div class="field">
+                        <label for="fullName">Full Name *</label>
+                        <input type="text" id="fullName" placeholder="Enter your full name" autocomplete="name" required>
+                        <small class="error"></small>
+                    </div>
+
+                    <div class="field">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" placeholder="you@example.com" autocomplete="email" required>
+                        <small class="error"></small>
+                    </div>
+
+                    <div class="field">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" placeholder="10-digit mobile number" maxlength="10" autocomplete="tel" required>
+                        <small class="error"></small>
+                    </div>
+
+                    <div class="field">
+                        <label for="city">City *</label>
+                        <input type="text" id="city" placeholder="Your city" autocomplete="address-level2" required>
+                        <small class="error"></small>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- STEP 2 -->
+            <section class="form-step" data-step="1">
+
+                <div class="step-heading">
+                    <p class="eyebrow">STEP 02 / 04</p>
+                    <h3>Your learning journey.</h3>
+                    <p>Tell us about your academic background.</p>
+                </div>
+
+                <div class="form-grid">
+
+                    <div class="field">
+                        <label for="degree">Degree *</label>
+                        <select id="degree" required>
+                            <option value="">Select degree</option>
+                            <option>B.Tech</option>
+                            <option>B.E.</option>
+                            <option>BCA</option>
+                            <option>MCA</option>
+                            <option>M.Tech</option>
+                            <option>Other</option>
+                        </select>
+                        <small class="error"></small>
+                    </div>
+
+                    <div class="field">
+                        <label for="branch">Branch / Specialization *</label>
+                        <input type="text" id="branch" placeholder="e.g. Computer Science" required>
+                        <small class="error"></small>
+                    </div>
+
+                    <div class="field">
+                        <label for="college">College / University *</label>
+                        <input type="text" id="college" placeholder="Enter institution name" required>
+                        <small class="error"></small>
+                    </div>
+
+                    <div class="field">
+                        <label for="graduation">Expected Graduation Year *</label>
+                        <select id="graduation" required>
+                            <option value="">Select year</option>
+                            <option>2026</option>
+                            <option>2027</option>
+                            <option>2028</option>
+                            <option>2029</option>
+                            <option>2030</option>
+                        </select>
+                        <small class="error"></small>
+                    </div>
+
+                    <div class="field full-width">
+                        <label for="workMode">Preferred Work Mode *</label>
+                        <select id="workMode" required>
+                            <option value="">Select preference</option>
+                            <option>Remote</option>
+                            <option>Hybrid</option>
+                            <option>On-site</option>
+                            <option>Flexible</option>
+                        </select>
+                        <small class="error"></small>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- STEP 3 -->
+            <section class="form-step" data-step="2">
+
+                <div class="step-heading">
+                    <p class="eyebrow">STEP 03 / 04</p>
+                    <h3>Show us what you can do.</h3>
+                    <p>Select your interests and share your work.</p>
+                </div>
+
+                <div class="field">
+                    <label for="domain">Preferred Internship Domain *</label>
+                    <select id="domain" required>
+                        <option value="">Choose your domain</option>
+                        <option>Web Development</option>
+                        <option>Full Stack Development</option>
+                        <option>Python Development</option>
+                        <option>Artificial Intelligence & ML</option>
+                        <option>Data Science</option>
+                        <option>Cybersecurity</option>
+                        <option>Cloud Computing</option>
+                        <option>Other</option>
+                    </select>
+                    <small class="error"></small>
+                </div>
+
+                <div class="field">
+                    <label>Technical Skills * <span class="hint">(Select at least one)</span></label>
+
+                    <div class="skills-grid">
+                        <label class="skill-option"><input type="checkbox" name="skills" value="HTML"> HTML</label>
+                        <label class="skill-option"><input type="checkbox" name="skills" value="CSS"> CSS</label>
+                        <label class="skill-option"><input type="checkbox" name="skills" value="JavaScript"> JavaScript</label>
+                        <label class="skill-option"><input type="checkbox" name="skills" value="React"> React</label>
+                        <label class="skill-option"><input type="checkbox" name="skills" value="Node.js"> Node.js</label>
+                        <label class="skill-option"><input type="checkbox" name="skills" value="Python"> Python</label>
+                        <label class="skill-option"><input type="checkbox" name="skills" value="SQL"> SQL</label>
+                        <label class="skill-option"><input type="checkbox" name="skills" value="Java"> Java</label>
+                        <label class="skill-option"><input type="checkbox" name="skills" value="Machine Learning"> Machine Learning</label>
+                        <label class="skill-option"><input type="checkbox" name="skills" value="Git & GitHub"> Git & GitHub</label>
+                    </div>
+                    <small class="error" id="skillsError"></small>
+                </div>
+
+                <div class="form-grid">
+
+                    <div class="field">
+                        <label for="github">GitHub Profile *</label>
+                        <input type="url" id="github" placeholder="https://github.com/username" required>
+                        <small class="error"></small>
+                    </div>
+
+                    <div class="field">
+                        <label for="linkedin">LinkedIn Profile *</label>
+                        <input type="url" id="linkedin" placeholder="https://linkedin.com/in/username" required>
+                        <small class="error"></small>
+                    </div>
+
+                    <div class="field full-width">
+                        <label for="resume">Resume (PDF, max 2 MB) *</label>
+                        <input type="file" id="resume" accept=".pdf,application/pdf" required>
+                        <small class="error"></small>
+                    </div>
+
+                    <div class="field full-width">
+                        <label for="about">Why are you interested in this internship?</label>
+                        <textarea id="about" rows="4" maxlength="500" placeholder="Tell us briefly about your interests and goals..."></textarea>
+                        <div class="character-count"><span id="charCount">0</span>/500</div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- STEP 4 -->
+            <section class="form-step" data-step="3">
+
+                <div class="step-heading">
+                    <p class="eyebrow">STEP 04 / 04</p>
+                    <h3>Review your application.</h3>
+                    <p>Check your information before completing the demo submission.</p>
+                </div>
+
+                <div class="review-content" id="reviewContent"></div>
+
+                <label class="consent">
+                    <input type="checkbox" id="consent">
+                    <span>I confirm that the information entered above is accurate.</span>
+                </label>
+                <small class="error" id="consentError"></small>
+
+            </section>
+
+            <!-- Navigation buttons -->
+            <div class="form-navigation">
+                <button type="button" class="btn-secondary" id="prevBtn" hidden>
+                    ← Previous
+                </button>
+
+                <button type="button" class="btn-primary" id="nextBtn">
+                    Continue →
+                </button>
+
+                <button type="submit" class="btn-primary" id="submitBtn" hidden>
+                    Complete Application →
+                </button>
+            </div>
+
+        </form>
+
+        <!-- Success screen -->
+        <section class="success-screen" id="successScreen" hidden>
+            <div class="success-icon">✓</div>
+            <p class="eyebrow">APPLICATION COMPLETED</p>
+            <h2>You're one step closer.</h2>
+            <p>Your demo application has been validated successfully.</p>
+            <div class="reference-box">
+                <span>DEMO REFERENCE ID</span>
+                <strong id="referenceId"></strong>
+            </div>
+            <p class="demo-note">This is a frontend-only demonstration. No application has been sent to an employer or stored on a server.</p>
+            <button type="button" class="btn-primary" id="restartBtn">Start New Application</button>
+        </section>
+
+    </section>
+
+    <footer>
+        <p>© 2026 LaunchPad. Built as a frontend learning project.</p>
+        <span>DESIGNED FOR THE NEXT GENERATION.</span>
+    </footer>
+
+</main>
+
+</body>
+</html>

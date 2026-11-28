@@ -1,0 +1,448 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102D35">
+  <title>FlowSpace | Creative Workspace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app-shell">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+      <a href="#" class="brand">
+        <span class="brand-mark">F</span>
+        <span>flowspace<span class="brand-dot">.</span></span>
+      </a>
+
+      <div class="workspace-switch">
+        <div class="workspace-icon">CW</div>
+        <div>
+          <strong>Creative Workspace</strong>
+          <small>Free workspace</small>
+        </div>
+        <span class="chevron">⌄</span>
+      </div>
+
+      <nav class="side-nav">
+        <p class="nav-label">WORKSPACE</p>
+        <a href="#overview" class="nav-link active">
+          <span class="nav-icon">▦</span> Overview
+        </a>
+        <a href="#projects" class="nav-link">
+          <span class="nav-icon">◫</span> My Projects
+          <span class="nav-count">8</span>
+        </a>
+        <a href="#tasks" class="nav-link">
+          <span class="nav-icon">☑</span> My Tasks
+        </a>
+        <a href="#activity" class="nav-link">
+          <span class="nav-icon">◷</span> Activity
+        </a>
+
+        <p class="nav-label second-label">TOOLS</p>
+        <a href="#calendar" class="nav-link">
+          <span class="nav-icon">▦</span> Calendar
+        </a>
+        <a href="#team" class="nav-link">
+          <span class="nav-icon">♧</span> Team
+        </a>
+        <a href="#settings" class="nav-link">
+          <span class="nav-icon">⚙</span> Settings
+        </a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="upgrade-card">
+          <div class="upgrade-symbol">✦</div>
+          <strong>Make room for big ideas.</strong>
+          <p>Keep your projects organized and your creativity flowing.</p>
+          <a href="#projects">Explore workspace →</a>
+        </div>
+
+        <div class="profile-mini">
+          <div class="avatar">AS</div>
+          <div class="profile-info">
+            <strong>Asma Hussain</strong>
+            <small>Workspace member</small>
+          </div>
+          <button class="more-button" aria-label="Profile options">···</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content" id="overview">
+
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+
+        <div class="breadcrumb">
+          Workspace <span>/</span> <strong>Overview</strong>
+        </div>
+
+        <div class="topbar-actions">
+          <label class="search-box">
+            <span>⌕</span>
+            <input type="search" id="searchInput" placeholder="Search projects...">
+            <kbd>⌘ K</kbd>
+          </label>
+          <button class="icon-button notification-button" aria-label="Notifications">
+            ♧<span class="notification-dot"></span>
+          </button>
+          <div class="avatar top-avatar">AS</div>
+        </div>
+      </header>
+
+      <div class="page-content">
+
+        <!-- WELCOME -->
+        <section class="welcome-section">
+          <div>
+            <p class="eyebrow">FRIDAY, NOVEMBER 28, 2026</p>
+            <h1>Good afternoon, Asma <span class="wave">✦</span></h1>
+            <p class="welcome-description">
+              Here's what's happening in your creative workspace today.
+            </p>
+          </div>
+          <button class="primary-button" id="openModal">
+            <span>＋</span> New project
+          </button>
+        </section>
+
+        <!-- STATS -->
+        <section class="stats-grid" aria-label="Workspace statistics">
+          <article class="stat-card">
+            <div class="stat-top">
+              <span>Total projects</span>
+              <span class="stat-icon teal-icon">◫</span>
+            </div>
+            <h2>08</h2>
+            <p><span class="positive">↗ 12%</span> compared to last month</p>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-top">
+              <span>Tasks completed</span>
+              <span class="stat-icon mint-icon">✓</span>
+            </div>
+            <h2 id="completedStat">24</h2>
+            <p><span class="positive">↗ 8%</span> productivity this week</p>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-top">
+              <span>In progress</span>
+              <span class="stat-icon blue-icon">◷</span>
+            </div>
+            <h2>06</h2>
+            <p>Across all active projects</p>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-top">
+              <span>Upcoming deadlines</span>
+              <span class="stat-icon peach-icon">⚑</span>
+            </div>
+            <h2>03</h2>
+            <p>Due within the next 7 days</p>
+          </article>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="section-block" id="projects">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">YOUR WORK</p>
+              <h2>Recent projects</h2>
+              <p class="section-subtitle">A little progress every day adds up.</p>
+            </div>
+
+            <div class="project-controls">
+              <select id="projectFilter" aria-label="Filter projects">
+                <option value="all">All projects</option>
+                <option value="In progress">In progress</option>
+                <option value="Planning">Planning</option>
+                <option value="Completed">Completed</option>
+              </select>
+              <button class="outline-button" id="viewAll">View all ↗</button>
+            </div>
+          </div>
+
+          <div class="projects-grid" id="projectsGrid">
+
+            <article class="project-card" data-status="In progress" data-name="Brand identity">
+              <div class="project-card-top">
+                <div class="project-art art-one">✳</div>
+                <button class="card-menu" aria-label="More options">···</button>
+              </div>
+              <span class="project-category">DESIGN</span>
+              <h3>Brand Identity</h3>
+              <p>Building a visual language for a modern lifestyle brand.</p>
+              <div class="project-meta">
+                <span class="status status-progress">● In progress</span>
+                <span>Dec 04</span>
+              </div>
+              <div class="progress-heading">
+                <span>Progress</span><strong>75%</strong>
+              </div>
+              <div class="progress-track"><span style="width:75%"></span></div>
+              <div class="project-footer">
+                <div class="avatar-stack">
+                  <span class="mini-avatar avatar-a">AS</span>
+                  <span class="mini-avatar avatar-b">RK</span>
+                  <span class="mini-avatar avatar-c">+</span>
+                </div>
+                <span class="task-total">12 tasks</span>
+              </div>
+            </article>
+
+            <article class="project-card" data-status="In progress" data-name="Website redesign">
+              <div class="project-card-top">
+                <div class="project-art art-two">⌘</div>
+                <button class="card-menu" aria-label="More options">···</button>
+              </div>
+              <span class="project-category">DEVELOPMENT</span>
+              <h3>Website Redesign</h3>
+              <p>Creating a seamless digital experience for customers.</p>
+              <div class="project-meta">
+                <span class="status status-progress">● In progress</span>
+                <span>Dec 08</span>
+              </div>
+              <div class="progress-heading">
+                <span>Progress</span><strong>48%</strong>
+              </div>
+              <div class="progress-track"><span style="width:48%"></span></div>
+              <div class="project-footer">
+                <div class="avatar-stack">
+                  <span class="mini-avatar avatar-d">AS</span>
+                  <span class="mini-avatar avatar-e">MJ</span>
+                </div>
+                <span class="task-total">18 tasks</span>
+              </div>
+            </article>
+
+            <article class="project-card" data-status="Planning" data-name="Social media campaign">
+              <div class="project-card-top">
+                <div class="project-art art-three">✺</div>
+                <button class="card-menu" aria-label="More options">···</button>
+              </div>
+              <span class="project-category">MARKETING</span>
+              <h3>Social Media Campaign</h3>
+              <p>Planning a fresh campaign for the upcoming launch.</p>
+              <div class="project-meta">
+                <span class="status status-planning">● Planning</span>
+                <span>Dec 12</span>
+              </div>
+              <div class="progress-heading">
+                <span>Progress</span><strong>20%</strong>
+              </div>
+              <div class="progress-track"><span style="width:20%"></span></div>
+              <div class="project-footer">
+                <div class="avatar-stack">
+                  <span class="mini-avatar avatar-f">AS</span>
+                  <span class="mini-avatar avatar-b">RK</span>
+                </div>
+                <span class="task-total">10 tasks</span>
+              </div>
+            </article>
+
+            <article class="project-card" data-status="Completed" data-name="Mobile app concept">
+              <div class="project-card-top">
+                <div class="project-art art-four">◈</div>
+                <button class="card-menu" aria-label="More options">···</button>
+              </div>
+              <span class="project-category">PRODUCT</span>
+              <h3>Mobile App Concept</h3>
+              <p>Exploring ideas for a simple and useful mobile app.</p>
+              <div class="project-meta">
+                <span class="status status-completed">● Completed</span>
+                <span>Nov 20</span>
+              </div>
+              <div class="progress-heading">
+                <span>Progress</span><strong>100%</strong>
+              </div>
+              <div class="progress-track"><span style="width:100%"></span></div>
+              <div class="project-footer">
+                <div class="avatar-stack">
+                  <span class="mini-avatar avatar-a">AS</span>
+                  <span class="mini-avatar avatar-e">MJ</span>
+                </div>
+                <span class="task-total">08 tasks</span>
+              </div>
+            </article>
+
+          </div>
+          <p class="empty-state" id="emptyProjects" hidden>No projects match your search.</p>
+        </section>
+
+        <!-- LOWER GRID -->
+        <div class="lower-grid">
+
+          <!-- TASKS -->
+          <section class="panel tasks-panel" id="tasks">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">STAY ON TRACK</p>
+                <h2>My tasks</h2>
+              </div>
+              <span class="today-tag">Today</span>
+            </div>
+
+            <div class="task-progress-summary">
+              <div>
+                <strong id="taskProgressText">2 of 4 completed</strong>
+                <p>You're making great progress!</p>
+              </div>
+              <span class="task-progress-number" id="taskPercent">50%</span>
+            </div>
+            <div class="progress-track task-main-progress">
+              <span id="taskProgressBar" style="width:50%"></span>
+            </div>
+
+            <div class="task-list">
+              <label class="task-item completed-task">
+                <input type="checkbox" checked>
+                <span class="custom-check"></span>
+                <span class="task-copy">
+                  <strong>Review brand guidelines</strong>
+                  <small>Brand Identity · 09:00 AM</small>
+                </span>
+                <span class="priority priority-high">High</span>
+              </label>
+
+              <label class="task-item">
+                <input type="checkbox">
+                <span class="custom-check"></span>
+                <span class="task-copy">
+                  <strong>Update homepage layout</strong>
+                  <small>Website Redesign · 11:30 AM</small>
+                </span>
+                <span class="priority priority-medium">Medium</span>
+              </label>
+
+              <label class="task-item completed-task">
+                <input type="checkbox" checked>
+                <span class="custom-check"></span>
+                <span class="task-copy">
+                  <strong>Prepare project notes</strong>
+                  <small>Social Campaign · 01:00 PM</small>
+                </span>
+                <span class="priority priority-low">Low</span>
+              </label>
+
+              <label class="task-item">
+                <input type="checkbox">
+                <span class="custom-check"></span>
+                <span class="task-copy">
+                  <strong>Share weekly progress</strong>
+                  <small>Workspace · 04:00 PM</small>
+                </span>
+                <span class="priority priority-high">High</span>
+              </label>
+            </div>
+          </section>
+
+          <!-- ACTIVITY -->
+          <section class="panel activity-panel" id="activity">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">WHAT'S HAPPENING</p>
+                <h2>Recent activity</h2>
+              </div>
+              <button class="text-button" id="activityMore">View all ↗</button>
+            </div>
+
+            <div class="activity-list">
+              <div class="activity-item">
+                <div class="activity-avatar activity-teal">RK</div>
+                <div class="activity-copy">
+                  <p><strong>Rahul Kumar</strong> commented on <strong>Brand Identity</strong></p>
+                  <small>“The new direction looks great!”</small>
+                  <time>10 minutes ago</time>
+                </div>
+              </div>
+
+              <div class="activity-item">
+                <div class="activity-avatar activity-mint">AS</div>
+                <div class="activity-copy">
+                  <p>You completed a task in <strong>Mobile App Concept</strong></p>
+                  <small>Project marked as completed.</small>
+                  <time>1 hour ago</time>
+                </div>
+              </div>
+
+              <div class="activity-item">
+                <div class="activity-avatar activity-blue">MJ</div>
+                <div class="activity-copy">
+                  <p><strong>Meera Joshi</strong> joined <strong>Website Redesign</strong></p>
+                  <small>New team member added.</small>
+                  <time>3 hours ago</time>
+                </div>
+              </div>
+
+              <div class="activity-item">
+                <div class="activity-avatar activity-peach">✦</div>
+                <div class="activity-copy">
+                  <p><strong>Weekly summary</strong> is ready</p>
+                  <small>Your workspace report is available.</small>
+                  <time>Yesterday</time>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+          <span>© 2026 FlowSpace. Made for creative minds.</span>
+          <span>Focus on progress, not perfection. <span class="footer-heart">♥</span></span>
+        </footer>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modalOverlay" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Close">×</button>
+      <p class="eyebrow">START SOMETHING NEW</p>
+      <h2 id="modalTitle">Create a project</h2>
+      <p class="modal-description">Give your next big idea a place to grow.</p>
+
+      <form id="projectForm">
+        <label for="projectName">Project name</label>
+        <input id="projectName" type="text" placeholder="e.g. Portfolio redesign" required maxlength="45">
+
+        <label for="projectCategory">Category</label>
+        <select id="projectCategory">
+          <option>DESIGN</option>
+          <option>DEVELOPMENT</option>
+          <option>MARKETING</option>
+          <option>PRODUCT</option>
+        </select>
+
+        <label for="projectStatus">Status</label>
+        <select id="projectStatus">
+          <option>Planning</option>
+          <option>In progress</option>
+          <option>Completed</option>
+        </select>
+
+        <button type="submit" class="primary-button modal-submit">Create project →</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
